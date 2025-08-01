@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>Formulario de registro</title>
+        <meta charset="UTF-8">
+        <link href="./css/diseño.css" rel="stylesheet">
+    </head>
+        <body>
+            
+            <form>
+                <h1>¡Registrate y te avisaremos si quedaste para el rango!</h1>
+                <div>
+                    <label for="nombre">Nombre: </label>
+                    <input id="nombre" type="text">
+                </div>
+                <div>
+                    <label for="apellido">Apellido: </label>
+                    <input id="apellido" type="text">
+                </div>
+                <div>
+                    <label for="correo">Correo Electrónico: </label>
+                    <input id="correo" type="email">
+                </div>
+                <div>
+                    <label for="name_game">Nombre en Juego: </label>
+                    <input id="name_game" type="text">
+                </div>
+                <div>
+                    <label for="contraseña">Contraseña: </label>
+                    <input id="contraseña" type="password">
+                </div>
+                <div>
+                    <label for="ccontraseña">Confirmar Contraseña: </label>
+                    <input id="ccontraseña" type="password">
+                </div>
+                <div>
+                    <label for="fecha">Fecha de nacimiento: </label>
+                    <input id="fecha" type="date">
+                </div>
+                    <label>Género: </label>
+                    <input type="radio" id="masculino" name="Género">
+                    <label for="masculino">Masculino</label>
+
+                    <input type="radio" id="femenino" name="Género">
+                    <label for="femenino">Femenino</label>
+
+                    <input type="radio" id="otro" name="Género">
+                    <label for="otro">Otro</label>
+                <div>
+                    <input type="checkbox" id="nao_nao">
+                    <label for="nao_nao">Voce no tem que suscribirse</label>
+                </div>
+                <label id="porque">Cuentanos por qué debemos elegirte</label>
+                <div>
+                    <textarea></textarea>
+                </div>
+                <label id="select">Selecciona el cargo al que postulas</label>
+                <div>
+                    <select id="cargo" multiple>
+                        <option>Director de Staff</option>
+                        <option>Administrador</option>
+                        <option>Moderador</option>
+                        <option>Helper</option>
+                        </select>
+                </div>
+                <button type="submit">
+                    Enviar!
+                </button>
+            </form>
+        </body>
+</html>
